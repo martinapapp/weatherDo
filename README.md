@@ -6,6 +6,7 @@
 ![MIT License](https://img.shields.io/badge/License-MIT-green?style=flat)
 
 An AI-powered weather chatbot that detects your location and gives you real-time weather info and outdoor activity suggestions — all in a conversational interface.
+*[link here](https://weather-do-chatbot.netlify.app/)*
 
 ## Index
 
